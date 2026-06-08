@@ -8,11 +8,13 @@
 
 ## Etapes d'installation 
 
+
 > Télécharger le dossier ZIP (ou bien git clone pour les connaisseurs)
-<img width="394" height="313" alt="code" src="" />
+<img width="398" height="323" alt="zip" src="https://github.com/user-attachments/assets/e1c7a7a7-3da4-4739-b7e5-2848a15d1964" />
 
 > Extraire le dossier : clic droit → "Extraire" ou "Extraire tout"
-<img width="510" height="511" alt="extraire" src="" />
+<img width="510" height="511" alt="extract" src="https://github.com/user-attachments/assets/ef035175-b762-4cf9-bfb8-bde12ed148d3" />
+
 
 > Suivre les étapes ci dessous en fonction de votre système d'exploitation
 
